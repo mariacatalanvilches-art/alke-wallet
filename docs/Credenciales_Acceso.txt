@@ -1,0 +1,6 @@
+ALKE WALLET - CREDENCIALES DE ACCESO
+
+Usuario: maria
+Contraseña: 1234
+
+Abrir index.html para iniciar la aplicación.
